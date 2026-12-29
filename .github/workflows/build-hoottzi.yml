@@ -22,7 +22,7 @@ jobs:
     - name: Set up Flutter
       uses: subosito/flutter-action@v2
       with:
-        flutter-version: '3.44.5'   # ou '3.44.9'
+        flutter-version: '3.44.5'
         channel: 'stable'
         cache: true
 
@@ -34,7 +34,7 @@ jobs:
       working-directory: ./app
 
     - name: Build Debug APK
-      run: flutter build apk --debug --stacktrace
+      run: flutter build apk --debug
       working-directory: ./app
 
     - name: Upload APK
