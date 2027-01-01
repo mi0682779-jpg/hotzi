@@ -69,7 +69,7 @@ class WifiDirectHotspot(private val context: Context, private val listener: List
             WifiP2pConfig.Builder()
                 .setNetworkName(networkName)
                 .setPassphrase(passphrase)
-                .setGroupOperatingBand(WifiP2pConfig.GROUP_OWNER_BAND_2GHZ)
+                .setGroupOperatingBand(WifiP2pConfig.GROUP_OWNER_BAND_5GHZ) // <-- MODIFIÉ ICI POUR LE 5 GHz
                 .enablePersistentMode(false)
                 .build()
         } catch (e: IllegalArgumentException) {
